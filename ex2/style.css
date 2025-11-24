@@ -1,0 +1,43 @@
+.container{
+    background-color: rgb(38, 36, 36);
+    width: 70vw;
+    height: 5vh;
+    display: flex;
+    color: white;
+    
+}
+.right{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding-right:10px ;
+    gap: 10px;
+}
+.left{
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    padding-left: 10px;
+}
+.menu-icon{
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .right{
+        display: none;
+        position: absolute;
+        right: 15%;
+        top: 80px;
+        width: 200px;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+        border-radius: 5px;
+    }
+    .menu-icon{
+        display: block;
+    }
+    
+}

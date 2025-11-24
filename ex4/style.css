@@ -1,0 +1,48 @@
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.big{
+    display: inline-block;
+    background: lightgreen;
+    padding: 20px 30px;
+    font-size: 24px;
+}
+
+.small{
+    display: none;
+    background: tomato;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+@media only screen and (min-width: 600px){
+    .big{
+        display: inline-block;
+    }
+    .small{
+        display: none;
+    }
+}
+.wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+
+}
+.content{
+    background: yellowgreen;
+    height: 300px;
+    width: clamp(300px, 100% ,800px);
+}
+@media only screen and (max-width: 599px){
+    .big{display: none;}
+    .small{display: inline-block;}
+}
+
